@@ -1,8 +1,14 @@
-# snake 
-snake game (简单版贪吃蛇小游戏、使用js和canvas制作)
-<img width="647" alt="WX20221222-172804@2x" src="https://user-images.githubusercontent.com/22751103/209102980-fd2b701e-70a4-407e-bfa2-ec7211119cc2.png">
+# snake
 
-# 思路
+A small Snake game built with JavaScript and Canvas. No build step — play it in the browser.
+
+[**Play the demo**](https://dalewang1995.github.io/snake/) · Use `↑ ↓ ← →` to steer.
+
+![Snake demo](demo.png)
+
+简单版贪吃蛇小游戏，使用 JS 和 Canvas 制作。
+
+## 思路
 任何代码开发之前都需要有个清晰的思路，这样后续开发才能游刃有余。
 - 生成一个表格
 - 随机在表格空白坐标点生成食物
